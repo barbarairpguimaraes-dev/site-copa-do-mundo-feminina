@@ -136,143 +136,151 @@ main {
   font-weight: 600;
   background: transparent;
 }
-/* ---------- Contagem regressiva (#contagem) ---------- */
-#contagem {
-  background: #F2F2F2;
-  border-radius: 12px;
-  padding: 32px 24px;
+/* ---------- Páginas internas (Seleções, Sedes, Jogos) ---------- */
+.page-header {
+  padding: 48px 0 32px;
+  border-bottom: 1px solid #BDBDBD;
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  align-items: center;
-  text-align: center;
-}
-
-#contagem h2 {
-  font-size: 24px;
-}
-#contagem > div {
-  display: flex;
-  flex-wrap: wrap;
   gap: 12px;
-  justify-content: center;
 }
+.page-header h1 {
+    font-size: 30px;
+  }
 
-#contagem > div > div {
-  background: #FFFFFF;
-  border: 1px solid #BDBDBD;
-  border-radius: 10px;
-  padding: 16px 20px;
-  min-width: 88px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  align-items: center;
-}
-
-#contagem span {
-  font-size: 24px;
-  font-weight: 700;
-}
-
-#contagem > div > div > span:last-child {
+.page-header > p:first-child {
   font-size: 14px;
-  font-weight: 400;
+  font-weight: 600;
   color: #555555;
-}
-/* ---------- Ingressos (#ingressos) ---------- */
-#ingressos {
-  margin-top: 32px;
-  border: 2px solid #1F1F1F;
-  border-radius: 12px;
-  padding: 28px 24px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  align-items: center;
-  justify-content: space-between;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
-#ingressos > div {
-  flex: 1 1 420px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+.page-header h1 {
+  font-size: 40px;
+  line-height: 1.15;
 }
 
-#ingressos h2 {
-  font-size: 26px;
-}
-
-#ingressos p {
-  font-size: 16px;
+.page-header > p:last-child {
+  font-size: 18px;
   color: #444444;
+  max-width: 680px;
 }
-/* ---------- Explore a Copa (#explore) ---------- */
-#explore {
-  padding: 56px 0 0;
+
+.secao-lista {
+  padding: 40px 0 0;
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-#explore > h2 {
-  font-size: 28px;
+.secao-lista h2 {
+  font-size: 24px;
 }
 
-#explore > div {
+.grid-cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 
-#explore article {
+.card {
   border: 1px solid #BDBDBD;
   border-radius: 12px;
   padding: 24px;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 10px;
 }
 
-#explore h3 {
+.card h3 {
   font-size: 20px;
 }
 
-#explore article p {
+.card p {
+  color: #444444;
+  font-size: 15px;
+}
+
+.tag {
+  display: inline-block;
+  background: #F2F2F2;
+  border: 1px solid #BDBDBD;
+  color: #1F1F1F;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* ---------- Cards das Sedes ---------- */
+.grid-sedes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.card-sede {
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-sede .placeholder {
+  flex: none;
+  border: none;
+  border-bottom: 2px dashed #9E9E9E;
+  border-radius: 0;
+  aspect-ratio: 16 / 9;
+}
+
+.card-sede > div {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.card-sede h3 {
+  font-size: 20px;
+}
+
+.card-sede p {
+  font-size: 15px;
   color: #444444;
 }
 
-#explore article a {
+/* ---------- Tabela de Jogos ---------- */
+.tabela-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #BDBDBD;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+th, td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #BDBDBD;
+  font-size: 15px;
+}
+
+thead th {
+  background: #F2F2F2;
+  font-weight: 700;
   color: #1F1F1F;
-  font-weight: 600;
-  text-decoration: none;
-  padding: 10px 0;
-}
-/* ---------- Footer ---------- */
-footer {
-  border-top: 1px solid #BDBDBD;
-  margin-top: 64px;
 }
 
-footer p {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 24px;
-  font-size: 14px;
-  color: #555555;
-}
-
-footer a {
-  color: #1F1F1F;
-}
-/* ---------- Responsivo ---------- */
-@media (max-width: 640px) {
-  #hero h1 {
-    font-size: 32px;
-  }
-
-  #contagem span {
-    font-size: 28px;
-  }
+tbody tr:last-child td {
+  border-bottom: none;
 }
